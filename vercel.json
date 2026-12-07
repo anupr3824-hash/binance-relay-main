@@ -1,0 +1,4 @@
+{
+  "regions": ["sin1"],
+  "rewrites": [{ "source": "/sapi/v1/pay/transactions", "destination": "/api/relay?__p=/sapi/v1/pay/transactions" }]
+}
